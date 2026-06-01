@@ -1,0 +1,4 @@
+# Core eval harness has ZERO required deps — it runs on the stdlib with the mock provider.
+# Install a provider SDK only when you switch LLM_PROVIDER to a real model:
+# anthropic>=0.40.0
+# openai>=1.40.0
